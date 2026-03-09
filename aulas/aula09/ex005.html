@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros passos com DOM</title>
+    <style>
+        body {
+            background-color: darkblue;
+            color: white;
+            font: bold 1.5em Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Iniciando os estudos DOM</h1>
+    <p>Resultado</p>
+    <p>Aprendendo a usar <strong>DOM</strong> em JavaScript</p>
+    <div id="msg">
+        <p class="UAU">Clique em mim</p>
+    </div>
+
+    <script>
+        var corpo = window.document.body
+        var p1 = window.document.getElementsByTagName('p') [1]
+        var d = window.document.getElementById('msg')
+        var c = window.document.getElementsByClassName('UAU')[0]
+
+        window.document.write(p1.innerHTML)
+        p1.style.color = 'lightblue'
+        d.style.backgroundColor = 'Aliceblue'
+        c.style.color = 'darkblue'
+        // d.innerText = 'Estou aguardando'
+        window.document.getElementById('msg')
+
+        var s = window.document.querySelector('div#msg')
+        d.style.border = 'black 5px dashed'
+    </script>
+
+</body>
+</html>
